@@ -1,38 +1,73 @@
-# ShopNest – React E-commerce Demo
+# 🛍️ ShopNest – Responsive React E-commerce Website
 
-A responsive e-commerce front end built with **React, JavaScript, HTML and CSS** (bundled with Vite).
+ShopNest is a responsive e-commerce website built using React.js. It provides a simple shopping experience with product browsing, search, category filtering, sorting, and cart management.
 
-## Features
-- Product listing with category filter and sorting (price, rating)
-- Live search across name, category and description
-- Shopping cart drawer: add, change quantity, remove, subtotal
-- Cart saved in `localStorage`, so it survives a page refresh
-- Responsive layout for phone, tablet and desktop
-- Keyboard accessible (focus styles, Esc closes the cart, ARIA labels)
+## 🌐 Live Demo
 
-## Getting started
-```bash
-npm install
-npm run dev      # http://localhost:5173
-npm run build    # production build in /dist
-```
+[Visit ShopNest](https://shop-nest-snowy-five.vercel.app/)
 
-## Project structure
-```
-src/
-  components/   Header, ProductCard, CartDrawer
-  context/      CartContext (useReducer + localStorage)
-  data/         products.js (sample catalogue)
-  App.jsx       search / filter / sort state
-  styles.css    all styling
-```
+## 💻 GitHub Repository
 
-## Deploy on GitHub Pages
-1. Push this repo to GitHub (branch `main`).
-2. In the repo go to **Settings → Pages → Source → GitHub Actions**.
-3. Every push to `main` builds and publishes the site automatically.
+[View Source Code](https://github.com/velpurimahesh/ShopNest)
 
-## Ideas to extend
-- Product detail page (React Router)
-- Real products from an API or JSON server
-- Wishlist, coupon codes, real checkout (Stripe / Razorpay)
+## ✨ Features
+
+- Browse products with descriptions, prices, and ratings.
+- Search products by name.
+- Filter products by category.
+- Sort products by price and rating.
+- Add products to the shopping cart.
+- Manage cart items and quantities.
+- Save cart data using Local Storage.
+- Responsive user interface.
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Local Storage
+- Git and GitHub
+- Vercel
+
+## ⚙️ Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/velpurimahesh/ShopNest.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd ShopNest
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## 🚀 Deployment
+
+The application is deployed using Vercel.
+
+**Live Website:** https://shop-nest-snowy-five.vercel.app/
+
+## 👨‍💻 Developer
+
+**Mahesh Babu Velpuri**
+
+- GitHub: [velpurimahesh](https://github.com/velpurimahesh)
